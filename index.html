@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0066ff" />
+
+  <!-- Primary SEO Title & Description (20+ Search Keyword Combinations) -->
+  <title>PixNaga — Photo to PDF, Merge PDF, Split &amp; Unmerge PDF, PDF Compressor &amp; Photo Resizer</title>
+  <meta name="description" content="PixNaga provides Photo Resizer, Photo to PDF Maker, Merge PDF, Split &amp; Unmerge PDF, and PDF Compressor tools. Select up to 50 photos or 100 PDFs (max 600 MB) with live % progress in English &amp; Hindi." />
+  <meta name="keywords" content="PixNaga, photo resizer, photo to pdf, merge pdf, split pdf, unmerge pdf, break merged pdf into pages, pdf compressor, pdf maker, image to pdf converter, jpg to pdf, png to pdf, combine pdf files, pdf merger online, compress pdf size, reduce pdf size by percentage, image size reducer, compress photo kb mb, resize 100 photos at once, folder to pdf converter, फोटो से PDF, PDF मर्ज, PDF अलग करें, PDF कंप्रेसर, फोटो रिसाइज़र" />
+  <meta name="author" content="PixNaga" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <!-- Canonical URL (Update domain if you connect a custom domain) -->
+  <link rel="canonical" href="https://pixnaga.com/" />
+
+  <!-- Google Search Console Verification: Replace content with your GSC token -->
+  <meta name="google-site-verification" content="REPLACE_WITH_YOUR_GSC_VERIFICATION_CODE" />
+
+  <!-- Google Analytics (GA4): Replace G-XXXXXXXXXX with your Measurement ID -->
+  <script>
+    window.PIXNAGA_GA_ID = 'G-XXXXXXXXXX';
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    if (window.PIXNAGA_GA_ID && window.PIXNAGA_GA_ID !== 'G-XXXXXXXXXX') {
+      var gaScript = document.createElement('script');
+      gaScript.async = true;
+      gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(window.PIXNAGA_GA_ID);
+      document.head.appendChild(gaScript);
+      gtag('js', new Date());
+      gtag('config', window.PIXNAGA_GA_ID);
+    }
+  </script>
+
+  <!-- Icons & Google Search Result Brand Logo -->
+  <link rel="icon" type="image/png" sizes="48x48" href="./assets/icon-48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="./assets/icon-96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
+  <link rel="manifest" href="./site.webmanifest" />
+
+  <!-- Open Graph & Social Search Previews -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PixNaga" />
+  <meta property="og:title" content="PixNaga — Photo to PDF, Merge PDF, Split / Unmerge PDF, PDF Compressor &amp; Photo Resizer" />
+  <meta property="og:description" content="Upload up to 100 photos or PDFs (or entire folders). Resize by target %, compress PDFs, merge PDFs, unmerge/split merged PDFs by custom page groups, and convert photos to PDF on Android, iOS &amp; Desktop." />
+  <meta property="og:url" content="https://pixnaga.com/" />
+  <meta property="og:image" content="https://pixnaga.com/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PixNaga — All-in-One Photo &amp; PDF Studio" />
+  <meta name="twitter:description" content="Convert 1–100 photos to PDF, merge or split/unmerge PDFs, compress PDFs, and resize photos with target % slider." />
+  <meta name="twitter:image" content="https://pixnaga.com/assets/og-image.png" />
+
+  <!-- Structured Data for Google Search Logo & Rich Snippets -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "PixNaga",
+        "url": "https://pixnaga.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://pixnaga.com/assets/logo-full.png",
+          "width": 512,
+          "height": 512
+        }
+      },
+      {
+        "@type": "WebSite",
+        "name": "PixNaga",
+        "url": "https://pixnaga.com/",
+        "inLanguage": ["en", "hi"]
+      },
+      {
+        "@type": "WebApplication",
+        "name": "PixNaga Photo & PDF Toolkit",
+        "url": "https://pixnaga.com/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Android, iOS, Windows, macOS, Linux",
+        "browserRequirements": "Requires HTML5 Canvas and JavaScript",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Photo to PDF Converter (1 to 100 images)",
+          "Merge PDF Files (2 to 100 PDFs)",
+          "PDF Compressor with Target Percentage Slider",
+          "Split and Unmerge Merged PDFs by Custom Page Groups with Remainder Handling",
+          "Photo Resizer and Size Reducer with Live Size Preview",
+          "Whole Folder Upload with Image/PDF Validation",
+          "English and Hindi Bilingual Interface"
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Fonts & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@500;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation Bar with Left Brand Logo & Name -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="./" class="brand-link" aria-label="PixNaga Home">
+        <img src="./assets/logo-mark.png" alt="PixNaga Logo" class="brand-logo" width="38" height="38" />
+        <span class="brand-name"><span class="brand-pix">Pix</span><span class="brand-naga">Naga</span></span>
+      </a>
+
+      <div class="header-actions">
+        <button type="button" id="manualNavBtn" class="manual-nav-btn" aria-label="User Manual">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+          <span class="btn-label" data-i18n="manualBtn">User Manual</span>
+        </button>
+
+        <div class="lang-switch" role="group" aria-label="Language Selector">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="hi">हिंदी</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <!-- Hero -->
+    <section class="hero">
+      <button type="button" id="heroManualBtn" class="hero-badge">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span data-i18n="heroBadge">Please Read User Manual</span>
+      </button>
+      <h1>
+        <span data-i18n="heroTitleStart">All-in-One </span>
+        <span class="accent-gradient" data-i18n="heroTitleAccent">Photo &amp; PDF Studio</span>
+        <span data-i18n="heroTitleEnd"> for Mobile &amp; Desktop</span>
+      </h1>
+      <p class="hero-sub" data-i18n="heroSub">
+        Convert 1 to 50 photos to PDF, merge or split up to 100 PDFs, compress PDFs by target %, and resize photos (up to 600 MB per batch).
+      </p>
+    </section>
+
+    <!-- Separate Function Buttons for All Tools + User Manual -->
+    <nav class="tool-grid" aria-label="PixNaga Tools">
+      <button type="button" class="tool-tab active" data-tool="photo-to-pdf">
+        <div class="tool-tab-top">
+          <span class="tool-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+          </span>
+          <span class="tool-tag" data-i18n="tabPhotoToPdfTag">Maker</span>
+        </div>
+        <div class="tool-title" data-i18n="tabPhotoToPdfTitle">Photo to PDF</div>
+        <div class="tool-desc" data-i18n="tabPhotoToPdfDesc">1–50 photos (max 600 MB) to PDF</div>
+      </button>
+
+      <button type="button" class="tool-tab" data-tool="merge-pdf">
+        <div class="tool-tab-top">
+          <span class="tool-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
+          </span>
+          <span class="tool-tag" data-i18n="tabMergePdfTag">Combine</span>
+        </div>
+        <div class="tool-title" data-i18n="tabMergePdfTitle">Merge PDF</div>
+        <div class="tool-desc" data-i18n="tabMergePdfDesc">Combine 2–100 PDFs in order</div>
+      </button>
+
+      <button type="button" class="tool-tab" data-tool="compress-pdf">
+        <div class="tool-tab-top">
+          <span class="tool-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 14h6v6"/><path d="M20 10h-6V4"/><path d="M14 10 21 3"/><path d="M3 21 10 14"/></svg>
+          </span>
+          <span class="tool-tag" data-i18n="tabCompressPdfTag">Target %</span>
+        </div>
+        <div class="tool-title" data-i18n="tabCompressPdfTitle">PDF Compressor</div>
+        <div class="tool-desc" data-i18n="tabCompressPdfDesc">Shrink PDF via target % slider</div>
+      </button>
+
+      <button type="button" class="tool-tab" data-tool="split-pdf">
+        <div class="tool-tab-top">
+          <span class="tool-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M16 3h5v5"/><path d="M8 3H3v5"/><path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3"/><path d="m15 9 6-6"/></svg>
+          </span>
+          <span class="tool-tag" data-i18n="tabSplitPdfTag">Unmerge</span>
+        </div>
+        <div class="tool-title" data-i18n="tabSplitPdfTitle">Split / Unmerge PDF</div>
+        <div class="tool-desc" data-i18n="tabSplitPdfDesc">Break merged PDF into N-page parts</div>
+      </button>
+
+      <button type="button" class="tool-tab" data-tool="photo-resizer">
+        <div class="tool-tab-top">
+          <span class="tool-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg>
+          </span>
+          <span class="tool-tag" data-i18n="tabPhotoResizerTag">Target %</span>
+        </div>
+        <div class="tool-title" data-i18n="tabPhotoResizerTitle">Photo Resizer</div>
+        <div class="tool-desc" data-i18n="tabPhotoResizerDesc">Reduce KB/MB size with % slider</div>
+      </button>
+
+      <button type="button" class="tool-tab" data-tool="manual">
+        <div class="tool-tab-top">
+          <span class="tool-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </span>
+          <span class="tool-tag" data-i18n="tabManualTag">Guide</span>
+        </div>
+        <div class="tool-title" data-i18n="tabManualTitle">User Manual</div>
+        <div class="tool-desc" data-i18n="tabManualDesc">Step-by-step guide (EN / HI)</div>
+      </button>
+    </nav>
+
+    <!-- Active Tool Workspace -->
+    <section id="toolWorkspace" class="workspace-card" aria-live="polite">
+      <div class="workspace-head">
+        <div>
+          <h2 id="wsTitle">Photo to PDF</h2>
+          <p id="wsDesc">1–50 photos (max 600 MB) to PDF</p>
+        </div>
+        <span id="capacityPill" class="capacity-pill">1 – 50 photos • Max 600 MB</span>
+      </div>
+
+      <!-- Accessible Off-Screen File & Folder Inputs (Native label picker prevents mobile bounce-back) -->
+      <input type="file" id="fileInput" class="sr-file-input" multiple />
+      <input type="file" id="folderInput" class="sr-file-input" webkitdirectory directory multiple />
+
+      <!-- Unified Drop & Upload Box -->
+      <div id="uploadZone" class="upload-zone">
+        <div class="upload-icon-wrap" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="17 8 12 3 7 8"/>
+            <line x1="12" y1="3" x2="12" y2="15"/>
+          </svg>
+        </div>
+        <h3 id="uploadHeading">Select 1 to 50 Photos (Max 600 MB) or Upload a Photo Folder</h3>
+        <p id="uploadHint" class="upload-hint">
+          Supports PNG, JPG, JPEG, WebP, GIF, BMP, SVG, AVIF, JFIF &amp; TIFF. Select up to 50 photos (600 MB max total; 300 MB or less recommended on low-RAM phones).
+        </p>
+
+        <div class="upload-btn-row">
+          <label for="fileInput" id="selectFilesBtn" class="btn btn-primary" role="button" tabindex="0">
+            Select Files
+          </label>
+          <button type="button" id="uploadFolderBtn" class="btn btn-secondary" data-i18n="uploadFolderBtn">
+            Upload Whole Folder
+          </button>
+        </div>
+
+        <p style="margin:0 auto 12px;max-width:640px;font-size:0.78rem;color:var(--ink-muted);" data-i18n="mobileMultiHint">
+          Phone Tip: Tap to checkmark multiple files together (or long-press the 1st file in Files view) to pick all files in one go. Low-RAM devices: keep batches under 300 MB.
+        </p>
+
+        <div class="folder-notice" role="note">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="8" x2="12" y2="12"/>
+            <line x1="12" y1="16" x2="12.01" y2="16"/>
+          </svg>
+          <div>
+            <strong data-i18n="folderNoticeStrong">Folder Upload Rule:</strong>
+            <span data-i18n="folderNoticeText">
+              A folder must contain ONLY images OR ONLY PDF files. If a folder mixes photos and PDFs or contains other file types, an error will be shown.
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Errors / Info Alerts -->
+      <div id="alertContainer"></div>
+
+      <!-- Detailed Telemetry Panel (Timing & Counts during Upload & Processing) -->
+      <div id="progressPanel" class="progress-panel hidden">
+        <div class="progress-top">
+          <span id="progressStage" class="progress-stage">Processing...</span>
+          <span id="progressPct" class="progress-pct">0%</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div id="progressFill" class="progress-bar-fill"></div>
+        </div>
+        <div class="progress-metrics">
+          <div class="metric-chip">
+            <span data-i18n="metricUploaded">Files Uploaded</span>
+            <strong id="metricUploadedVal">0 / 0</strong>
+          </div>
+          <div class="metric-chip">
+            <span data-i18n="metricElapsed">Elapsed Time</span>
+            <strong id="metricElapsedVal">0s</strong>
+          </div>
+          <div class="metric-chip">
+            <span data-i18n="metricRemaining">Time Remaining</span>
+            <strong id="metricRemainingVal">...</strong>
+          </div>
+          <div class="metric-chip">
+            <span data-i18n="metricEstTotal">Est. Total Time</span>
+            <strong id="metricTotalVal">...</strong>
+          </div>
+        </div>
+        <div style="margin-top:10px;text-align:right;">
+          <button type="button" id="cancelBtn" class="btn btn-secondary btn-sm" data-i18n="cancelBtn">Cancel</button>
+        </div>
+      </div>
+
+      <!-- Tool-Specific Controls -->
+      <div class="controls-grid">
+        <!-- 1. Photo to PDF Panel -->
+        <div id="panel-photo-to-pdf" class="panel-box">
+          <h3 class="panel-title" data-i18n="p2pSettingsTitle">PDF Page &amp; Export Options</h3>
+          <div class="field-grid">
+            <div class="field">
+              <label for="p2pPageSize" data-i18n="labelPageSize">Page Size</label>
+              <select id="p2pPageSize">
+                <option value="a4" data-i18n="optA4">A4 (Standard)</option>
+                <option value="letter" data-i18n="optLetter">US Letter</option>
+                <option value="fit" data-i18n="optFit">Fit to Photo Size</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="p2pOrientation" data-i18n="labelOrientation">Orientation</label>
+              <select id="p2pOrientation">
+                <option value="auto" data-i18n="optOrientAuto">Auto (Match Photo)</option>
+                <option value="portrait" data-i18n="optOrientPortrait">Portrait</option>
+                <option value="landscape" data-i18n="optOrientLandscape">Landscape</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="p2pMargin" data-i18n="labelMargin">Page Margin</label>
+              <select id="p2pMargin">
+                <option value="0" data-i18n="optMarginNone">No Margin (Edge to Edge)</option>
+                <option value="12" selected data-i18n="optMarginSmall">Small (12pt)</option>
+                <option value="28" data-i18n="optMarginMedium">Medium (28pt)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="p2pQuality" data-i18n="labelPdfQuality">Image Quality in PDF</label>
+              <select id="p2pQuality">
+                <option value="0.92" data-i18n="optQualHigh">High Quality (92%)</option>
+                <option value="0.82" selected data-i18n="optQualBalanced">Balanced (82%)</option>
+                <option value="0.68" data-i18n="optQualCompact">Compact (68%)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="p2pFileName" data-i18n="labelPdfName">Output File Name</label>
+              <input type="text" id="p2pFileName" value="PixNaga-photos" />
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Merge PDF Panel -->
+        <div id="panel-merge-pdf" class="panel-box hidden">
+          <h3 class="panel-title" data-i18n="mergeSettingsTitle">Merge PDF Order &amp; Output</h3>
+          <p style="margin:0;font-size:0.86rem;color:var(--ink-muted);" data-i18n="mergeHint">
+            Use the ↑ / ↓ arrows in the list below to arrange PDF sequence before merging.
+          </p>
+        </div>
+
+        <!-- 3. PDF Compressor Panel (Straight-line Circular Target % Slider + Live Size) -->
+        <div id="panel-compress-pdf" class="panel-box hidden">
+          <h3 class="panel-title" data-i18n="compressSettingsTitle">Target Size % Controller</h3>
+          <div class="target-slider-box">
+            <div class="slider-header">
+              <label for="compressSlider" style="font-weight:800;font-size:0.9rem;" data-i18n="compressSliderLabel">
+                Target File Size Percentage
+              </label>
+              <span id="compressPctBadge" class="slider-badge">50%</span>
+            </div>
+            <div class="pix-range-wrap">
+              <input type="range" id="compressSlider" class="pix-range" min="15" max="95" step="5" value="50" />
+            </div>
+            <div class="live-size-bar">
+              <span><span data-i18n="liveOrigTotal">Original Total:</span> <strong id="compressLiveOrig">—</strong></span>
+              <span><span data-i18n="liveEstOutput">Live Estimated Target:</span> <strong id="compressLiveEst" class="target-val">~50%</strong></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="compressMode" data-i18n="compressModeLabel">Compression Mode</label>
+            <select id="compressMode">
+              <option value="smart" selected data-i18n="optCompSmart">Smart Target Recompress (Hits Low Target %)</option>
+              <option value="lossless" data-i18n="optCompLossless">Fast Lossless Stream Clean</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- 4. Split / Unmerge PDF Panel (Break Merged PDF into Custom Pages with Remainder Handling) -->
+        <div id="panel-split-pdf" class="panel-box hidden">
+          <h3 class="panel-title" data-i18n="splitSettingsTitle">Split &amp; Unmerge Merged PDF Options</h3>
+          <div class="field-grid">
+            <div class="field">
+              <label for="splitPagesInput" data-i18n="splitPagesLabel">Pages per Unmerged PDF (N)</label>
+              <input type="number" id="splitPagesInput" min="1" max="1000" value="2" />
+              <div style="margin-top:8px;font-size:0.78rem;font-weight:700;color:var(--ink-muted);" data-i18n="splitQuickLabel">
+                Quick Page Choices:
+              </div>
+              <div class="split-quick-pills">
+                <button type="button" class="chip-btn" data-split-preset="1">1</button>
+                <button type="button" class="chip-btn active" data-split-preset="2">2</button>
+                <button type="button" class="chip-btn" data-split-preset="3">3</button>
+                <button type="button" class="chip-btn" data-split-preset="5">5</button>
+                <button type="button" class="chip-btn" data-split-preset="10">10</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="splitRemainderMode" data-i18n="splitRemainderLabel">When Extra Remainder Pages Are Left (Odd / Not Divisible):</label>
+              <select id="splitRemainderMode">
+                <option value="combined" selected data-i18n="optRemCombined">Put all remaining pages together in 1 extra PDF (Recommended)</option>
+                <option value="single-pages" data-i18n="optRemSinglePages">Split remaining pages into separate 1-page PDFs</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="splitLiveSummary" class="split-live-summary" data-i18n="splitUploadPrompt">
+            Upload a merged PDF to preview how many unmerged PDFs and remainder pages will be created.
+          </div>
+          <p style="margin:10px 0 0;font-size:0.8rem;font-weight:700;color:var(--primary-dark);" data-i18n="splitBatchHint">
+            1 output PDF downloads directly; multiple unmerged PDFs pack into "PixNaga-unmerged-pdfs.zip" plus individual download buttons.
+          </p>
+        </div>
+
+        <!-- 5. Photo Resizer & Target % Size Reducer Panel -->
+        <div id="panel-photo-resizer" class="panel-box hidden">
+          <h3 class="panel-title" data-i18n="resizerSettingsTitle">Target Size % &amp; Dimensions</h3>
+          <div class="target-slider-box">
+            <div class="slider-header">
+              <label for="resizerSlider" style="font-weight:800;font-size:0.9rem;" data-i18n="resizerSliderLabel">
+                Target Photo Size Percentage
+              </label>
+              <span id="resizerPctBadge" class="slider-badge">50%</span>
+            </div>
+            <div class="pix-range-wrap">
+              <input type="range" id="resizerSlider" class="pix-range" min="1" max="100" step="1" value="50" />
+            </div>
+            <div class="live-size-bar">
+              <span><span data-i18n="liveOrigTotal">Original Total:</span> <strong id="resizerLiveOrig">—</strong></span>
+              <span><span data-i18n="liveEstOutput">Live Estimated Target:</span> <strong id="resizerLiveEst" class="target-val">~50%</strong></span>
+            </div>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="resizerDimPreset" data-i18n="resizerDimLabel">Resize Dimensions</label>
+              <select id="resizerDimPreset">
+                <option value="original" data-i18n="optDimOriginal">Keep Original Dimensions</option>
+                <option value="1920" data-i18n="optDim1920">Max 1920px (Full HD)</option>
+                <option value="1280" data-i18n="optDim1280">Max 1280px (Web / Social)</option>
+                <option value="800" data-i18n="optDim800">Max 800px (Compact)</option>
+                <option value="custom" data-i18n="optDimCustom">Custom Max Width / Height</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="resizerFormat" data-i18n="resizerFormatLabel">Download Format</label>
+              <select id="resizerFormat">
+                <option value="jpg" data-i18n="optFmtJpg">JPG (.jpg) — Best for Size Reduction</option>
+                <option value="webp" data-i18n="optFmtWebp">WebP (.webp) — Ultra Small &amp; Sharp</option>
+                <option value="png" data-i18n="optFmtPng">PNG (.png) — Lossless</option>
+                <option value="same" data-i18n="optFmtSame">Keep Original Format</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="resizerCustomDims" class="field-grid hidden" style="margin-top:10px;">
+            <div class="field">
+              <label for="resizerCustomW" data-i18n="resizerCustomW">Max Width (px)</label>
+              <input type="number" id="resizerCustomW" value="1280" min="32" max="10000" />
+            </div>
+            <div class="field">
+              <label for="resizerCustomH" data-i18n="resizerCustomH">Max Height (px)</label>
+              <input type="number" id="resizerCustomH" value="1280" min="32" max="10000" />
+            </div>
+          </div>
+
+          <p id="resizerBatchNote" style="margin:10px 0 0;font-size:0.8rem;font-weight:700;color:var(--primary-dark);"></p>
+        </div>
+      </div>
+
+      <!-- Queued Files List -->
+      <div id="queueSection" class="hidden">
+        <div class="queue-header">
+          <h3><span data-i18n="queuedTitle">Selected Queue</span> (<span id="queueCountBadge">0 / 50</span>)</h3>
+          <button type="button" id="clearQueueBtn" class="btn btn-secondary btn-sm" data-i18n="clearQueueBtn">Clear All</button>
+        </div>
+        <div id="queueList" class="queue-list"></div>
+      </div>
+
+      <!-- Primary Action Bar with Live Inline Processing % Progress -->
+      <div class="action-bar">
+        <button type="button" id="runActionBtn" class="btn btn-primary btn-main-run">Create PDF Now</button>
+        <div class="action-progress-inline" aria-live="polite">
+          <div class="action-progress-track">
+            <div id="actionProgressFill" class="action-progress-fill"></div>
+            <span id="actionProgressPct" class="action-progress-pct">0%</span>
+          </div>
+          <span id="actionProgressStatus" class="action-progress-status">Ready</span>
+        </div>
+      </div>
+
+      <!-- Ready Output Downloads -->
+      <div id="resultCard" class="result-card hidden">
+        <div class="result-head">
+          <h3 data-i18n="resultDoneTitle">Your Files Are Ready!</h3>
+          <span id="resultStats" class="result-stats"></span>
+        </div>
+        <div id="resultDownloads" class="result-downloads"></div>
+        <div id="resultItemsList" class="result-items-list"></div>
+      </div>
+    </section>
+
+    <!-- User Manual Panel -->
+    <section id="manualWorkspace" class="workspace-card hidden">
+      <div class="workspace-head">
+        <div>
+          <h2 data-i18n="manualHeading">PixNaga User Manual — How Every Tool Works</h2>
+          <p data-i18n="manualSub">Simple step-by-step instructions for Android, iPhone (iOS), and Desktop users.</p>
+        </div>
+      </div>
+      <div id="manualCardsGrid" class="manual-grid"></div>
+    </section>
+
+    <!-- Popular Tools & Bilingual FAQ Section for Users & Search Indexing -->
+    <section class="seo-section">
+      <h2 data-i18n="seoHeading">Photo &amp; PDF Tools Directory</h2>
+      <p data-i18n="seoIntro">
+        Select any tool below to open it directly.
+      </p>
+
+      <div class="keyword-pills">
+        <button type="button" class="keyword-pill" data-jump-tool="photo-to-pdf">Photo to PDF</button>
+        <button type="button" class="keyword-pill" data-jump-tool="photo-to-pdf">Image to PDF Converter</button>
+        <button type="button" class="keyword-pill" data-jump-tool="photo-to-pdf">JPG &amp; PNG to PDF Maker</button>
+        <button type="button" class="keyword-pill" data-jump-tool="photo-to-pdf">Bulk 50 Photos to PDF</button>
+        <button type="button" class="keyword-pill" data-jump-tool="merge-pdf">Merge PDF Files</button>
+        <button type="button" class="keyword-pill" data-jump-tool="merge-pdf">Combine Multiple PDFs</button>
+        <button type="button" class="keyword-pill" data-jump-tool="split-pdf">Split &amp; Unmerge PDF</button>
+        <button type="button" class="keyword-pill" data-jump-tool="split-pdf">Break Merged PDF Pages</button>
+        <button type="button" class="keyword-pill" data-jump-tool="compress-pdf">PDF Compressor</button>
+        <button type="button" class="keyword-pill" data-jump-tool="compress-pdf">Reduce PDF Size by %</button>
+        <button type="button" class="keyword-pill" data-jump-tool="photo-resizer">Photo Resizer</button>
+        <button type="button" class="keyword-pill" data-jump-tool="photo-resizer">Image Size Reducer KB/MB</button>
+        <button type="button" class="keyword-pill" data-jump-tool="photo-to-pdf">Folder to PDF Converter</button>
+        <button type="button" class="keyword-pill" data-jump-tool="photo-resizer">फोटो रिसाइज़र • PDF अलग करें</button>
+      </div>
+
+      <div id="faqList" class="faq-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <img src="./assets/logo-mark.png" alt="PixNaga" width="24" height="24" />
+      <span>PixNaga</span>
+    </div>
+    <div class="footer-links">
+      <button type="button" id="privacyLinkBtn" class="footer-link-btn" data-i18n="footerPrivacyLink">Privacy Policy</button>
+      <button type="button" id="termsLinkBtn" class="footer-link-btn" data-i18n="footerTermsLink">Terms &amp; Disclaimer</button>
+    </div>
+    <span data-i18n="footerNote">PixNaga — Photo &amp; PDF Tools</span>
+  </footer>
+
+  <!-- Lightweight Privacy Policy & Terms Modal -->
+  <div id="legalModal" class="legal-modal hidden" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
+    <div id="legalModalBackdrop" class="legal-modal-backdrop"></div>
+    <div class="legal-modal-card">
+      <div class="legal-modal-head">
+        <h2 id="legalModalTitle">Privacy Policy</h2>
+        <button type="button" id="legalModalCloseBtn" class="icon-mini-btn" aria-label="Close">✕</button>
+      </div>
+      <div id="legalModalBody" class="legal-modal-body"></div>
+      <div class="legal-modal-foot">
+        <button type="button" id="legalModalOkBtn" class="btn btn-primary btn-sm" data-i18n="modalCloseBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Self-Hosted Libraries -->
+  <script src="./vendor/pdf-lib.min.js"></script>
+  <script src="./vendor/jszip.min.js"></script>
+  <script src="./i18n.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
